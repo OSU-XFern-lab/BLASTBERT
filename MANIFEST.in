@@ -1,0 +1,4 @@
+include README.md LICENSE CITATION.cff environment.yml
+recursive-include examples *.fasta *.csv *.md
+recursive-include scripts *.py *.md
+recursive-include tests *.py

@@ -1,0 +1,11 @@
+name: blastbert
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.11
+  - blast=2.17.0
+  - prodigal=2.6.3
+  - pip
+  - pip:
+      - -e .[dev,figures]

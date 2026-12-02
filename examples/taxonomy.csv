@@ -1,0 +1,3 @@
+genome_id,Domain,Phylum,Genus,Species
+toy_ref_1,Bacteria,Toyphylum,Toygenus,Toygenus alpha
+toy_ref_2,Bacteria,Toyphylum,Othergenus,Othergenus beta
